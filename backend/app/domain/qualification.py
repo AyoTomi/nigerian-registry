@@ -2,9 +2,9 @@
 import re
 from dataclasses import dataclass
 
-from app.domain.gazetteer import find_place
+from app.domain.gazetteer import find_places
 
-RULE_VERSION = "1.2"
+RULE_VERSION = "2.0"
 COUNTRY = re.compile(r"\bnigerian?s?\b", re.IGNORECASE)
 RANK = {"low": 1, "medium": 2, "high": 3}
 
@@ -27,14 +27,24 @@ def qualify(title: str, abstract: str | None,
     for name, country in sorted(set(institutions), key=str):
         if (country or "").upper() == "NG":
             add("I", name, "author_affiliation", "high")
-    for source, content, place_tier in (("title", title, "medium"),
-                                        ("abstract", abstract or "", "low")):
+    hits = []
+    for source, content in (("title", title), ("abstract", abstract or "")):
         if match := COUNTRY.search(content):
             add("S", match.group(), source, "high")
-        elif hit := find_place(content):
-            place, matched = hit
-            add("S", matched, source, "low" if place.ambiguous else place_tier,
-                place_id=place.id, state=place.state)
+        hits += [(place, matched, source) for place, matched in find_places(content)]
+    names: dict[str, set[str]] = {}
+    for place, _, _ in hits:
+        if place.state:
+            names.setdefault(place.state, set()).add(place.name)
+    seen = set()
+    for place, matched, source in hits:
+        if (place.id, source) in seen:
+            continue
+        seen.add((place.id, source))
+        supported = len(names.get(place.state, ())) > 1  # same-state context
+        clear_title = source == "title" and not place.ambiguous
+        add("S", matched, source, "medium" if supported or clear_title else "low",
+            place_id=place.id, state=place.state)
     if not found:
         return None
     tier = max((e["tier"] for e in found), key=RANK.get)

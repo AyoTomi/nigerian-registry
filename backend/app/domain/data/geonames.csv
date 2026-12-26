@@ -1,0 +1,1147 @@
+id,name,state,ambiguous,aliases
+GN-2317548,Zuru,Kebbi,no,
+GN-2317569,Zungeru,Niger,no,
+GN-2317765,Zaria,Kaduna,no,
+GN-2317818,Zango,Katsina,yes,
+GN-2317887,Zalanga,Bauchi,no,
+GN-2317899,Zaki Biam,Benue,no,Zaki-Biam
+GN-2317936,Zadawa,Bauchi,no,
+GN-2317982,Yuli,Bauchi,yes,
+GN-2318044,Yola,Adamawa,no,
+GN-2318123,Yenagoa,Bayelsa,no,
+GN-2318166,Yelwa,Plateau,no,
+GN-2318238,Yashikira,Kwara,no,
+GN-2318374,Yandev,Benue,no,
+GN-2318383,Yanda Bayo,Bauchi,no,Yanda-Bayo
+GN-2318399,Yamrat,Bauchi,no,
+GN-2318480,Yajiwa,Borno,no,
+GN-2318534,Wuyo,Borno,no,
+GN-2318858,Wurno,Sokoto,no,
+GN-2318921,Wukari,Taraba,no,
+GN-2318933,Wudil,Kano,no,
+GN-2319078,Wawa,Niger,yes,
+GN-2319123,Wasagu,Kebbi,no,
+GN-2319133,Warri,Delta,no,
+GN-2319257,Wamba,Nasarawa,yes,
+GN-2319345,Wagini,Katsina,no,
+GN-2319407,Vom,Plateau,no,
+GN-2319480,Uyo,Akwa Ibom,no,
+GN-2319642,Uruobo-Okija,Anambra,no,Uruobo Okija
+GN-2319668,Uromi,Edo,no,
+GN-2320417,Umunede,Delta,no,
+GN-2320576,Umuahia,Abia,no,
+GN-2320746,Ukata,Niger,no,
+GN-2320829,Ughelli,Delta,no,
+GN-2320831,Ugep,Cross River,no,
+GN-2320920,Uga,Anambra,yes,
+GN-2320966,Udi,Enugu,no,
+GN-2321031,Ubiaja,Edo,no,
+GN-2321057,Uba,Borno,yes,
+GN-2321688,Tube,Ogun,no,
+GN-2321926,Toungo,Adamawa,no,
+GN-2322021,Tokombere,Borno,no,
+GN-2322263,Tegina,Niger,no,
+GN-2322495,Tambuwal,Sokoto,no,
+GN-2322529,Talata Mafara,Zamfara,no,Talata-Mafara
+GN-2322552,Takum,,no,
+GN-2322592,Takai,Kano,no,
+GN-2322722,Suya,Kwara,no,
+GN-2322733,Surulere,,no,
+GN-2322794,Suleja,Niger,no,
+GN-2322907,Sokoto State,Sokoto,no,Sokoto-State
+GN-2322911,Sokoto,Sokoto,no,
+GN-2322957,Soba,Kaduna,yes,
+GN-2323011,Siluko,Edo,no,
+GN-2323090,Shomolu,Lagos,no,
+GN-2323146,Shinkafi,Zamfara,no,
+GN-2323344,Shani,Borno,no,
+GN-2323349,Shanga,Kebbi,no,
+GN-2323390,Saki,Oyo,yes,
+GN-2323411,Shagamu,Ogun,no,
+GN-2323418,Shaffa,Borno,no,
+GN-2323579,Sauri,Zamfara,no,
+GN-2323675,Sapele,Delta,no,
+GN-2323858,Samamiya,Jigawa,no,
+GN-2324024,Sade,Bauchi,no,
+GN-2324281,Runka,Katsina,no,
+GN-2324325,Ruma,Katsina,yes,
+GN-2324433,Rivers State,Rivers,no,Rivers-State
+GN-2324439,Riti,Taraba,no,
+GN-2324460,Ringim,Jigawa,no,
+GN-2324504,Rijau,Niger,no,
+GN-2324575,Rano,Kano,no,
+GN-2324706,Rabah,Sokoto,no,
+GN-2324767,Potiskum,Yobe,no,
+GN-2324774,Port Harcourt,Rivers,no,Port-Harcourt
+GN-2324828,Plateau State,Plateau,no,Plateau-State
+GN-2324857,Pindiga,Gombe,no,
+GN-2324960,Patigi,Kwara,no,
+GN-2324962,Patani,Delta,no,
+GN-2325032,Panyam,Plateau,no,
+GN-2325060,Pankshin,Plateau,no,
+GN-2325161,Ozubulu,Anambra,no,
+GN-2325171,Ozezebiri,Bayelsa,no,
+GN-2325190,Oyo State,Oyo,no,Oyo-State
+GN-2325200,Oyo,Oyo,yes,
+GN-2325249,Oyan,Osun,no,
+GN-2325307,Owode,Ogun,no,
+GN-2325314,Owo,Ondo,no,
+GN-2325330,Owerri,Imo,no,
+GN-2325437,Otukpa,Benue,no,
+GN-2325457,Ota,Ogun,yes,
+GN-2325506,Otan Ayegbaju,Osun,no,Otan-Ayegbaju
+GN-2325590,Osogbo,Osun,no,
+GN-2325592,Oshodi,Lagos,no,
+GN-2325713,Orodo,Imo,no,
+GN-2325725,Orlu,Imo,no,
+GN-2325733,Orita-Eruwa,Oyo,no,Orita Eruwa
+GN-2325803,Orerokpe,Delta,no,
+GN-2325821,Ore,Ondo,no,
+GN-2325902,Opi,Enugu,yes,
+GN-2326016,Onitsha,Anambra,no,
+GN-2326168,Ondo State,Ondo,no,Ondo-State
+GN-2326171,Ondo,Ondo,no,
+GN-2326188,Omuo-Ekiti,Ekiti,no,Omuo Ekiti
+GN-2326200,Omu-Aran,Kwara,no,Omu Aran
+GN-2326221,Omoku,Rivers,no,
+GN-2326302,Olupona,Osun,no,
+GN-2326811,Okuta,Kwara,no,
+GN-2326899,Okrika,Rivers,no,
+GN-2327143,Okigwe,Imo,no,
+GN-2327220,Okene,Kogi,no,
+GN-2327223,Oke Mesi,Osun,no,Oke-Mesi
+GN-2327233,Oke Ila,Ekiti,no,Oke-Ila
+GN-2327236,Okeho,Oyo,no,
+GN-2327494,Ohafia-Ifigh,Abia,no,Ohafia Ifigh
+GN-2327513,Ogwashi-Uku,Delta,no,Ogwashi Uku
+GN-2327521,Oguta,Imo,no,
+GN-2327523,Ogurugu,Kogi,no,
+GN-2327546,Ogun State,Ogun,no,Ogun-State
+GN-2327650,Ogoja,Cross River,no,
+GN-2327735,Ogbomoso,Oyo,no,
+GN-2327827,Ogaminana,Kogi,no,
+GN-2327879,Offa,Kwara,yes,
+GN-2328090,Ode,Ondo,no,
+GN-2328113,Ochobo,Benue,no,
+GN-2328151,Obudu,Cross River,no,
+GN-2328153,Obubra,Cross River,no,
+GN-2328185,Obonoma,Rivers,no,
+GN-2328192,Obolo-Eke (1),Enugu,no,Obolo Eke (1);Obolo-Eke-(1)
+GN-2328276,Obiaruku,Delta,no,
+GN-2328617,Numan,Adamawa,no,
+GN-2328684,Nsukka,Enugu,no,
+GN-2328765,Nnewi,Anambra,no,
+GN-2328790,Nkwerre,Imo,no,
+GN-2328811,Nkpor,Anambra,no,
+GN-2328925,Niger State,Niger,no,Niger-State
+GN-2328952,Nguru,Yobe,no,
+GN-2328960,Ngurore,Adamawa,no,
+GN-2329087,Ngala,Borno,yes,
+GN-2329114,New Shagunnu,Niger,no,New-Shagunnu
+GN-2329451,Nasarawa,Nasarawa,no,
+GN-2329562,Nafada,Gombe,no,
+GN-2329639,Mutum Biyu,Taraba,no,Mutum-Biyu
+GN-2329660,Mushin,Lagos,no,
+GN-2329664,Musawa,Katsina,no,
+GN-2329821,Mubi,Adamawa,no,
+GN-2329920,Moriki,Zamfara,no,
+GN-2329946,Monguno,Borno,no,
+GN-2329981,Mokwa,Niger,no,
+GN-2330028,Modakeke,Osun,no,
+GN-2330082,Misau,Bauchi,no,
+GN-2330087,Miringa,Borno,no,
+GN-2330100,Minna,Niger,no,
+GN-2330241,Imeko,Ogun,no,
+GN-2330369,Mberubu,Enugu,no,
+GN-2330543,Mayo-Belwa,Adamawa,no,Mayo Belwa
+GN-2330589,Machina,Yobe,no,
+GN-2330664,Mashi,Katsina,yes,
+GN-2330717,Maru,Zamfara,yes,
+GN-2330719,Marte,Borno,no,
+GN-2330937,Mando,Kaduna,no,
+GN-2331005,Malumfashi,Katsina,no,
+GN-2331037,Mallammaduri,Jigawa,no,
+GN-2331140,Makurdi,Benue,no,
+GN-2331158,Makoko,Lagos,no,
+GN-2331267,Maiyama,Kebbi,no,
+GN-2331447,Maiduguri,Borno,no,
+GN-2331493,Mahuta,Kebbi,yes,
+GN-2331528,Magumeri,Borno,no,
+GN-2331686,Madara,Bauchi,yes,
+GN-2331694,Madala,Federal Capital Territory,no,
+GN-2331715,Madagali,Adamawa,no,
+GN-2331939,Lokoja,Kogi,no,
+GN-2332079,Lere,,yes,
+GN-2332197,Lau,Taraba,yes,
+GN-2332249,Lapai,Niger,no,
+GN-2332280,Langtang,Plateau,yes,
+GN-2332337,Lame,Bauchi,no,
+GN-2332357,Lalupon,Oyo,no,
+GN-2332453,Lagos State,Lagos,no,Lagos-State
+GN-2332459,Lagos,Lagos,yes,
+GN-2332504,Lafiagi,Kwara,no,
+GN-2332515,Lafia,Nasarawa,no,
+GN-2332662,Kwolla,Plateau,no,
+GN-2332733,Kwatarkwashi,Zamfara,no,
+GN-2332785,Kwara State,Kwara,no,Kwara-State
+GN-2332865,Kwali,Federal Capital Territory,no,
+GN-2332871,Kwale,Delta,yes,
+GN-2333064,Kuta,Niger,yes,
+GN-2333096,Kusheriki,Niger,no,
+GN-2333312,Kura,Kano,no,
+GN-2333451,Kumo,Gombe,no,
+GN-2333490,Kumagunnam,Yobe,no,
+GN-2333563,Kukawa,Borno,no,
+GN-2333604,Kuje,Federal Capital Territory,no,
+GN-2333606,Kujama,Kaduna,no,
+GN-2333884,Koton-Karfe,Kogi,no,Koton Karfe
+GN-2334008,Kontagora,Niger,no,
+GN-2334018,Konkwesso,Niger,no,
+GN-2334044,Konduga,Borno,no,
+GN-2334153,Koko,Ogun,yes,
+GN-2334306,Kiyawa,Jigawa,no,
+GN-2334327,Kisi,Oyo,no,
+GN-2334502,Kibiya,Kano,no,
+GN-2334592,Kende,Kebbi,no,
+GN-2334649,Kafin Hausa,Jigawa,no,Kafin-Hausa
+GN-2334652,Keffi,Nasarawa,no,
+GN-2334674,Kazaure,Jigawa,no,
+GN-2334756,Kaura Namoda,Zamfara,no,Kaura-Namoda
+GN-2334797,Katsina State,Katsina,no,Katsina-State
+GN-2334801,Katsina-Ala,Benue,no,Katsina Ala
+GN-2334802,Katsina,Katsina,no,
+GN-2334861,Katagum,Bauchi,no,
+GN-2335015,Kari,Bauchi,yes,
+GN-2335196,Kano State,Kano,no,Kano-State
+GN-2335204,Kano,Kano,yes,
+GN-2335219,Kankara,Katsina,no,
+GN-2335333,Kamba,Kebbi,no,
+GN-2335369,Kaltungo,Gombe,no,
+GN-2335500,Kajuru,Kaduna,no,
+GN-2335568,Kangiwa,Kebbi,no,
+GN-2335596,Kaiama,Kwara,no,
+GN-2335614,Kagoro,Kaduna,no,
+GN-2335709,Kafarati,Gombe,no,
+GN-2335713,Kafanchan,Kaduna,no,
+GN-2335722,Kaduna State,Kaduna,no,Kaduna-State
+GN-2335727,Kaduna,Kaduna,no,
+GN-2335798,Kachia,Kaduna,no,
+GN-2335843,Kabba,Kogi,no,
+GN-2335953,Jos,Plateau,no,
+GN-2336056,Jimeta,Adamawa,no,
+GN-2336092,Jikamshi,Katsina,no,
+GN-2336137,Jibia,Katsina,no,
+GN-2336237,Jega,Kebbi,no,
+GN-2336251,Jebba,Kwara,no,
+GN-2336589,Jalingo,Taraba,no,
+GN-2336624,Lajere,Yobe,no,
+GN-2336798,Iyesi,Ogun,no,
+GN-2336905,Iwo,Osun,no,
+GN-2336985,Itu,Akwa Ibom,yes,
+GN-2337148,Isieke,Ebonyi,no,
+GN-2337181,Iseyin,Oyo,no,
+GN-2337207,Ise-Ekiti,Ekiti,no,Ise Ekiti
+GN-2337227,Isara,Ogun,no,
+GN-2337235,Isanlu-Itedoijowa,Kogi,no,Isanlu Itedoijowa
+GN-2337313,Irewe,Lagos,no,
+GN-2337352,Ipoti,Ekiti,no,
+GN-2337379,Iperu,Ogun,no,
+GN-2337490,Inisa,Osun,no,
+GN-2337540,Imota,Lagos,no,
+GN-2337542,Imo State,Imo,no,Imo-State
+GN-2337639,Ilorin,Kwara,no,
+GN-2337652,Ilogbo,Ogun,no,
+GN-2337659,Ilobu,Osun,no,
+GN-2337666,Illushi,Edo,no,
+GN-2337680,Illela,Sokoto,yes,
+GN-2337704,Ilesa,Osun,no,
+GN-2337759,Ilaro,Ogun,no,
+GN-2337762,Ilare,Ondo,no,
+GN-2337765,Ila Orangun,Osun,no,Ila-Orangun
+GN-2338106,Ikot Ekpene,Akwa Ibom,no,Ikot-Ekpene
+GN-2338242,Ikom,Cross River,no,
+GN-2338269,Ikirun,Osun,no,
+GN-2338273,Ikire,Osun,no,
+GN-2338287,Ikere-Ekiti,Ekiti,no,Ikere Ekiti
+GN-2338305,Ikem,Enugu,no,
+GN-2338313,Ikeja,Lagos,no,
+GN-2338325,Ikare,Ondo,no,
+GN-2338334,Ikang,Cross River,no,
+GN-2338356,River Atuwara,Ogun,no,River-Atuwara
+GN-2338371,Ijoko,Ogun,no,
+GN-2338385,Ijero-Ekiti,Ekiti,no,Ijero Ekiti
+GN-2338393,Ijiegwu maa clan,Cross River,no,Ijiegwu-maa-clan
+GN-2338400,Ijebu Ode,Ogun,no,Ijebu-Ode
+GN-2338401,Ijebu-Jesa,Osun,no,Ijebu Jesa
+GN-2338403,Ijebu-Igbo,Ogun,no,Ijebu Igbo
+GN-2338404,Ijebu-Ife,Ogun,no,Ijebu Ife
+GN-2338469,Iho,Imo,no,
+GN-2338497,Ihiala,Anambra,no,
+GN-2338612,Ichemidiara Commuity,Delta,no,Ichemidiara-Commuity
+GN-2338630,Igede-Ekiti,Ekiti,no,Igede Ekiti
+GN-2338640,Igbo-Ukwu,Anambra,no,Igbo Ukwu
+GN-2338660,Igbor,Benue,no,
+GN-2338669,Igbo-Ora,Oyo,no,Igbo Ora
+GN-2338711,Igboho,Oyo,no,
+GN-2338772,Igbeti,Oyo,no,
+GN-2338775,Igbessa,Ogun,no,
+GN-2338810,Igbara-Odo,Ekiti,no,Igbara Odo
+GN-2338840,Igarra,Edo,no,
+GN-2338855,Igangan,Oyo,no,
+GN-2338863,Igabi,Kaduna,no,
+GN-2338873,Ifon,Ondo,no,
+GN-2338876,Ifo,Ogun,no,
+GN-2338900,Ile-Ife,Osun,no,Ile Ife
+GN-2338908,Ifaki,Ekiti,no,
+GN-2339065,Idiroko,Ogun,no,
+GN-2339150,Idanre,Ondo,no,
+GN-2339156,Idah,Kogi,no,
+GN-2339170,Icheu,Kogi,no,
+GN-2339287,Ibi,Taraba,yes,
+GN-2339293,Ibeto,Niger,no,
+GN-2339354,Ibadan,Oyo,no,
+GN-2339403,Hunkuyi,Kaduna,no,
+GN-2339468,Holma,Adamawa,yes,
+GN-2339483,Hinna,Gombe,no,
+GN-2339631,Hadejia,Jigawa,no,
+GN-2339665,Gwoza,Borno,no,
+GN-2339706,Gwio Kura,Yobe,no,Gwio-Kura
+GN-2339753,Gwasoro,Kwara,no,
+GN-2339756,Gwarzo,Kano,no,
+GN-2339786,Gwaram,,no,
+GN-2339811,Gwandu,Kebbi,no,
+GN-2339863,Gwagwalada,Federal Capital Territory,no,
+GN-2339892,Gwadabawa,Sokoto,no,
+GN-2339937,Gusau,Zamfara,no,
+GN-2340086,Gummi,Zamfara,no,
+GN-2340091,Gumel,Jigawa,no,
+GN-2340132,Gulma,Kebbi,no,
+GN-2340170,Gujba,Yobe,no,
+GN-2340323,Goronyo,Sokoto,no,
+GN-2340350,Gorgoram,Yobe,no,
+GN-2340389,Gora,Katsina,yes,
+GN-2340404,Goniri,Yobe,no,
+GN-2340446,Gombi,Adamawa,no,
+GN-2340451,Gombe,Gombe,yes,
+GN-2341275,Gembu,Taraba,no,
+GN-2341294,Geidam,Yobe,no,
+GN-2341355,Gbongan,Osun,no,
+GN-2341374,Gboko,Benue,no,
+GN-2341580,Gaya,Kano,yes,
+GN-2341641,Gassol,Taraba,no,
+GN-2341656,Gashua,Yobe,no,
+GN-2341758,Garko,,no,
+GN-2341955,Ganye,Adamawa,no,
+GN-2342125,Gandi,Sokoto,yes,
+GN-2342192,Gamboru,Borno,no,
+GN-2342199,Gamawa,Bauchi,no,
+GN-2342291,Gakem,Cross River,no,
+GN-2342340,Gagarawa,Jigawa,no,
+GN-2342439,Gabarin,Bauchi,no,
+GN-2342490,Funtua,Katsina,no,
+GN-2342628,Fiditi,Oyo,no,
+GN-2342883,Ezza-Ohu,Ebonyi,no,Ezza Ohu
+GN-2343057,Etinan,Akwa Ibom,no,
+GN-2343073,Ete,Enugu,yes,
+GN-2343093,Esuk Oron,Akwa Ibom,no,Esuk-Oron
+GN-2343144,Eruwa,Oyo,no,
+GN-2343252,Epe,Lagos,yes,
+GN-2343270,Enugu-Ukwu,Anambra,no,Enugu Ukwu
+GN-2343273,Enugu-Ezike,Enugu,no,Enugu Ezike
+GN-2343279,Enugu,Enugu,no,
+GN-2343299,Emure-Ekiti,Ekiti,no,Emure Ekiti
+GN-2343512,Elele,Rivers,no,
+GN-2343641,Ekpoma,Edo,no,
+GN-2343720,Eket,Akwa Ibom,no,
+GN-2343776,Ejirin,Lagos,no,
+GN-2343784,Ejigbo,Osun,no,
+GN-2343822,Eha Amufu,Enugu,no,Eha-Amufu
+GN-2343943,Egbe,Kogi,no,
+GN-2343983,Efon-Alaaye,Ekiti,no,Efon Alaaye
+GN-2343985,Effium,Ebonyi,no,
+GN-2344053,Ede,Osun,yes,
+GN-2344082,Ebute Ikorodu,Lagos,no,Ebute-Ikorodu
+GN-2344217,Dutsin-Ma,Katsina,no,Dutsin Ma
+GN-2344229,Dutsen Wai,Kaduna,no,Dutsen-Wai
+GN-2344245,Dutse,Jigawa,no,
+GN-2344415,Duku,Niger,yes,
+GN-2344418,Dukku,Gombe,no,
+GN-2344600,Doma,Nasarawa,yes,
+GN-2344760,Disina,Bauchi,no,
+GN-2344804,Dindima,Bauchi,no,
+GN-2344854,Dikwa,Borno,no,
+GN-2344941,Dengi,Plateau,no,
+GN-2344981,Dekina,Kogi,no,
+GN-2345029,Deba,Gombe,yes,
+GN-2345094,Daura,,no,
+GN-2345152,Darazo,Bauchi,no,
+GN-2345172,Dapchi,Yobe,no,
+GN-2345213,Dan Sadau,Zamfara,no,Dan-Sadau
+GN-2345282,Dankama,Katsina,no,
+GN-2345283,Dankalwa,Yobe,no,
+GN-2345306,Danja,Katsina,no,
+GN-2345336,Dan Gora,Kano,no,Dan-Gora
+GN-2345349,Dange,Sokoto,no,
+GN-2345498,Damboa,Borno,no,
+GN-2345505,Dambatta,Kano,no,
+GN-2345521,Damaturu,Yobe,no,
+GN-2345526,Damasak,Borno,no,
+GN-2345643,Dakingari,Kebbi,no,
+GN-2345785,Dadiya,Gombe,no,
+GN-2345872,Dabai,Kebbi,no,
+GN-2345891,Cross River State,Cross River,no,Cross-River-State
+GN-2346199,Tsafe,Zamfara,no,
+GN-2346229,Calabar,Cross River,no,
+GN-2346317,Burutu,Delta,no,
+GN-2346322,Burumburum,Kaduna,no,
+GN-2346399,Bununu,Bauchi,no,
+GN-2346401,Dass,Bauchi,no,
+GN-2346561,Bukuru,,no,
+GN-2346615,Buguma,Rivers,no,
+GN-2346632,Buga,Nasarawa,yes,
+GN-2346734,Twon-Brass,Bayelsa,no,Twon Brass
+GN-2346788,Bornu Yassu,Borno,no,Bornu-Yassu
+GN-2346794,Borno State,Borno,no,Borno-State
+GN-2346800,Bori,Rivers,yes,
+GN-2346805,Ugbokpo,Benue,no,
+GN-2346812,Bonny,Rivers,no,
+GN-2346843,Bomadi,Delta,no,
+GN-2346887,Bokkos,Plateau,no,
+GN-2346893,Bokani,Niger,no,
+GN-2346896,Boju,Benue,yes,
+GN-2346906,Boi,Bauchi,no,
+GN-2346951,Bode Saadu,Kwara,no,Bode-Saadu
+GN-2346995,Biu,Borno,no,
+GN-2347041,Birniwa,Jigawa,no,
+GN-2347057,Birnin Kudu,Jigawa,no,Birnin-Kudu
+GN-2347059,Birnin Kebbi,Kebbi,no,Birnin-Kebbi
+GN-2347061,Sofo-Birnin-Gwari,Kaduna,no,Sofo Birnin Gwari
+GN-2347109,Bin Yauri,Kebbi,no,Bin-Yauri
+GN-2347116,Binji,Sokoto,no,
+GN-2347155,Biliri,Gombe,no,
+GN-2347209,Bida,Niger,no,
+GN-2347266,Benue State,Benue,no,Benue-State
+GN-2347279,Benisheikh,Borno,no,
+GN-2347283,Benin City,Edo,no,Benin-City
+GN-2347303,Bende,Abia,no,
+GN-2347304,Bena,Kebbi,yes,
+GN-2347330,Beli,Taraba,no,
+GN-2347383,Bebeji,Kano,no,
+GN-2347468,Bauchi State,Bauchi,no,Bauchi-State
+GN-2347470,Bauchi,Bauchi,no,
+GN-2347483,Batsari,Katsina,no,
+GN-2347592,Baro,Niger,yes,
+GN-2347758,Bara,Gombe,yes,
+GN-2347954,Bama,Borno,yes,
+GN-2348118,Bakori,Katsina,no,
+GN-2348228,Baissa,Taraba,no,
+GN-2348259,Bagudo,Kebbi,no,
+GN-2348298,Bugana,Kogi,no,
+GN-2348365,Badeggi,Niger,no,
+GN-2348395,Badagry,Lagos,no,
+GN-2348419,Babura,Jigawa,no,
+GN-2348507,Babana,Niger,yes,
+GN-2348595,Azare,Bauchi,no,
+GN-2348773,Awka,Anambra,no,
+GN-2348783,Awgu,Enugu,no,
+GN-2348874,Auna,Niger,no,
+GN-2348892,Auchi,Edo,no,
+GN-2349019,Atani,Anambra,no,
+GN-2349030,Atan,Ogun,no,
+GN-2349276,Asaba,Delta,no,
+GN-2349360,Arochukwu,Abia,no,
+GN-2349431,Argungu,Kebbi,no,
+GN-2349529,Aramoko-Ekiti,Ekiti,no,Aramoko Ekiti
+GN-2349558,Apomu,Osun,no,
+GN-2349788,Ankpa,Kogi,no,
+GN-2349797,Anka,Zamfara,no,
+GN-2349951,Anchau,Kaduna,yes,
+GN-2349961,Anambra State,Anambra,no,Anambra-State
+GN-2350027,Amper,Plateau,no,
+GN-2350172,Amassoma,Bayelsa,no,
+GN-2350249,Amaigbo,Abia,no,
+GN-2350259,Amagunze,Enugu,no,
+GN-2350434,Aliayabiagba,Lagos,no,
+GN-2350436,Aliade,Benue,no,
+GN-2350523,Alasia,Lagos,no,
+GN-2350592,Alapa,Oyo,no,
+GN-2350806,Akwanga,Nasarawa,no,
+GN-2350813,Akwa Ibom State,Akwa Ibom,no,Akwa-Ibom-State
+GN-2350841,Akure,Ondo,no,
+GN-2350886,Aku,Enugu,no,
+GN-2351027,Akko,Gombe,no,
+GN-2351156,Ake-Eze,Enugu,no,Ake Eze
+GN-2351209,Akankpa,Cross River,no,
+GN-2351461,Ajasse Ipo,Kwara,no,Ajasse-Ipo
+GN-2351470,Ajaokuta,Kogi,no,
+GN-2351657,Ahoada,Rivers,no,
+GN-2351740,Agulu,Anambra,no,
+GN-2351850,Ago-Are,Oyo,no,Ago Are
+GN-2351927,Agenebode,Edo,no,
+GN-2351943,Agege,Lagos,no,
+GN-2351979,Agbor,Delta,no,
+GN-2352110,Agbabu,Ondo,no,
+GN-2352175,Agaie,Niger,no,
+GN-2352250,Afikpo,Ebonyi,no,
+GN-2352352,Adoru,Kogi,no,
+GN-2352356,Ado-Odo,Ogun,no,Ado Odo
+GN-2352379,Ado-Ekiti,Ekiti,no,Ado Ekiti
+GN-2352589,Adani,Enugu,no,
+GN-2352776,Federal Capital Territory,Federal Capital Territory,no,Federal-Capital-Territory
+GN-2352778,Abuja,Federal Capital Territory,no,
+GN-2352804,Abraka,Delta,no,
+GN-2352857,Abocho,Kogi,no,
+GN-2352947,Abeokuta,Ogun,no,
+GN-2353099,Abakaliki,Ebonyi,no,
+GN-2353100,Abak,Akwa Ibom,no,
+GN-2353151,Aba,Abia,yes,
+GN-2565340,Abia State,Abia,no,Abia-State
+GN-2565341,Delta State,Delta,no,Delta-State
+GN-2565342,Adamawa State,Adamawa,no,Adamawa-State
+GN-2565343,Edo State,Edo,no,Edo-State
+GN-2565344,Enugu State,Enugu,no,Enugu-State
+GN-2565345,Jigawa State,Jigawa,no,Jigawa-State
+GN-2566633,Obalende,Lagos,no,
+GN-2566636,Ajegunle,Lagos,no,
+GN-2566637,Aiyetoro,Lagos,no,
+GN-2566676,Alimosho,Lagos,no,
+GN-2566696,Akowonjo,Lagos,no,
+GN-2591159,Degema Hulk,Rivers,no,Degema-Hulk
+GN-2595344,Bayelsa State,Bayelsa,no,Bayelsa-State
+GN-2595345,Ebonyi State,Ebonyi,no,Ebonyi-State
+GN-2595346,Ekiti State,Ekiti,no,Ekiti-State
+GN-2595347,Gombe State,Gombe,no,Gombe-State
+GN-2595348,Nasarawa State,Nasarawa,no,Nasarawa-State
+GN-2595349,Zamfara State,Zamfara,no,Zamfara-State
+GN-2597363,Kebbi State,Kebbi,no,Kebbi-State
+GN-2597364,Kogi State,Kogi,no,Kogi-State
+GN-2597365,Osun State,Osun,no,Osun-State
+GN-2597366,Taraba State,Taraba,no,Taraba-State
+GN-2597367,Yobe State,Yobe,no,Yobe-State
+GN-6776134,Banki,Borno,yes,
+GN-7644922,Ikorodu,Lagos,no,
+GN-7701336,Aba North,Abia,no,Aba-North
+GN-7701374,Aba South,Abia,no,Aba-South
+GN-7701376,Ikwuano,Abia,no,
+GN-7701380,Ukwa East,Abia,no,Ukwa-East
+GN-7701381,Esit Eket,Akwa Ibom,no,Esit-Eket
+GN-7701382,Mkpat Enin,Akwa Ibom,no,Mkpat-Enin
+GN-7701383,Oruk Anam,Akwa Ibom,no,Oruk-Anam
+GN-7701409,Anambra East,Anambra,no,Anambra-East
+GN-7701411,Anaocha,Anambra,no,
+GN-7701412,Awka North,Anambra,no,Awka-North
+GN-7701413,Awka South,Anambra,no,Awka-South
+GN-7701428,Tofa,Kano,no,
+GN-7701432,Katcha,Niger,no,
+GN-7701433,Magama,Niger,no,
+GN-7701464,Rafi,Niger,no,
+GN-7701466,Ede North,Osun,no,Ede-North
+GN-7701468,Egbedore,Osun,no,
+GN-7701469,Ife Central,Osun,no,Ife-Central
+GN-7701471,Ife East,Osun,no,Ife-East
+GN-7701472,Ife South,Osun,no,Ife-South
+GN-7701474,Ifelodun,,no,
+GN-7701475,Ila,Osun,no,
+GN-7701476,Irepodun,,no,
+GN-7701477,Irewole,Osun,no,
+GN-7701478,Isokan,Osun,no,
+GN-7701479,Odo Otin,Osun,no,Odo-Otin
+GN-7701480,Ola Oluwa,Osun,no,Ola-Oluwa
+GN-7701482,Olorunda,Osun,no,
+GN-7701483,Oriade,Osun,no,
+GN-7701486,Iwajowa,Oyo,no,
+GN-7701488,Olorunsogo,Oyo,no,
+GN-7701489,Oluyole,Oyo,no,
+GN-7701491,Ona Ara,Oyo,no,Ona-Ara
+GN-7701492,Orelope,Oyo,no,
+GN-7701495,Ahoada West,Rivers,no,Ahoada-West
+GN-7701497,Akuku Toru,Rivers,no,Akuku-Toru
+GN-7701499,Andoni,Rivers,no,
+GN-7701519,Etche,Rivers,no,
+GN-7701521,Ogba/Egbema/Ndoni,Rivers,no,Ogba Egbema Ndoni
+GN-7701522,Omumma,Rivers,no,
+GN-7701523,Oyigbo,Rivers,no,
+GN-7701524,Tai,Rivers,yes,
+GN-7701525,Bodinga,Sokoto,no,
+GN-7701527,Sokoto North,Sokoto,no,Sokoto-North
+GN-7701528,Sokoto South,Sokoto,no,Sokoto-South
+GN-7701530,Anambra West,Anambra,no,Anambra-West
+GN-7701531,Idemili North,Anambra,no,Idemili-North
+GN-7701532,Idemili South,Anambra,no,Idemili-South
+GN-7701533,Njikoka,Anambra,no,
+GN-7701534,Nnewi South,Anambra,no,Nnewi-South
+GN-7701535,Ogbaru,Anambra,no,
+GN-7701536,Orumba North,Anambra,no,Orumba-North
+GN-7701537,Orumba South,Anambra,no,Orumba-South
+GN-7701538,Oyi,Anambra,no,
+GN-7729904,Guma,Benue,yes,
+GN-7729905,Gwer East,Benue,no,Gwer-East
+GN-7729906,Logo,Benue,no,
+GN-7729907,Ogbadibo,Benue,no,
+GN-7729908,Vandeikya,Benue,no,
+GN-7729909,Warawa,Kano,no,
+GN-7729910,Kankia,Katsina,no,
+GN-7729911,Mai'Adua,Katsina,no,
+GN-7729912,Sabuwa,Katsina,no,
+GN-7729915,Aniocha South,Delta,no,Aniocha-South
+GN-7729917,Ethiope West,Delta,no,Ethiope-West
+GN-7729918,Ethiope East,Delta,no,Ethiope-East
+GN-7729919,Ika North East,Delta,no,Ika-North-East
+GN-7729921,Ika South,Delta,no,Ika-South
+GN-7729922,Isoko North,Delta,no,Isoko-North
+GN-7729923,Isoko South,Delta,no,Isoko-South
+GN-7729925,Ndokwa East,Delta,no,Ndokwa-East
+GN-7729927,Ndokwa West,Delta,no,Ndokwa-West
+GN-7729931,Oshimili North,Delta,no,Oshimili-North
+GN-7729934,Oshimili South,Delta,no,Oshimili-South
+GN-7729936,Udu,Delta,no,
+GN-7729938,Ughelli North,Delta,no,Ughelli-North
+GN-7729939,Ughelli South,Delta,no,Ughelli-South
+GN-7729940,Ukwuani,Delta,no,
+GN-7729942,Warri North,Delta,no,Warri-North
+GN-7729943,Warri South,Delta,no,Warri-South
+GN-7729945,Uvwie,Delta,no,
+GN-7729946,Warri South-West,Delta,no,Warri South West;Warri-South-West
+GN-7729947,Aboh-Mbaise,Imo,no,Aboh Mbaise
+GN-7729948,Ahiazu-Mbaise,Imo,no,Ahiazu Mbaise
+GN-7729949,Ehime -Mbano,Imo,no,Ehime  Mbano;Ehime--Mbano
+GN-7729951,Ihitte/Uboma,Imo,no,Ihitte Uboma
+GN-7729952,Isiala Mbano,Imo,no,Isiala-Mbano
+GN-7729953,Mbatoli,Imo,no,
+GN-7729955,Njaba,Imo,no,
+GN-7729956,Obowo,Imo,no,
+GN-7729957,Ohaji/Egbema,Imo,no,Ohaji Egbema
+GN-7729959,Orsu,Imo,no,
+GN-7729960,Oru East,Imo,no,Oru-East
+GN-7729961,Oru West,Imo,no,Oru-West
+GN-7729962,Owerri West,Imo,no,Owerri-West
+GN-7729963,Ohafia,Abia,no,
+GN-7729964,Unuimo,Imo,no,
+GN-7729965,Adavi,Kogi,no,
+GN-7729966,Fufore,Adamawa,no,
+GN-7729967,Bassa,,yes,
+GN-7729968,Ibaji,Kogi,no,
+GN-7729969,Igalamela-Odolu,Kogi,no,Igalamela Odolu
+GN-7729971,Ijumu,Kogi,no,
+GN-7729972,Kabba/Bunu,Kogi,no,Kabba Bunu
+GN-7729974,Mopa-Muro,Kogi,no,Mopa Muro
+GN-7729975,Ofu,Kogi,yes,
+GN-7729976,Okehi,Kogi,no,
+GN-7729979,Omala,Kogi,no,
+GN-7729980,Yagba East,Kogi,no,Yagba-East
+GN-7729981,Yagba West,Kogi,no,Yagba-West
+GN-7729983,Agwara,Niger,no,
+GN-7729987,Borgu,Niger,no,
+GN-7729988,Bogoro,Bauchi,no,
+GN-7729989,Chanchaga,Niger,no,
+GN-7729991,Edati,Niger,no,
+GN-7730000,Kwande,Benue,no,
+GN-7730003,Boki,Cross River,no,
+GN-7730004,Afikpo North,Ebonyi,no,Afikpo-North
+GN-7730005,Ikwo,Ebonyi,no,
+GN-7730006,Izzi,Ebonyi,no,
+GN-7730007,Enugu East,Enugu,no,Enugu-East
+GN-7730008,Igbo-Eze-North,Enugu,no,Igbo Eze North
+GN-7730012,Ngaski,Kebbi,no,
+GN-7730013,Yauri,Kebbi,yes,
+GN-7730015,Gbako,Niger,no,
+GN-7730017,Gurara,Niger,no,
+GN-7730021,Lavun,Niger,no,
+GN-7730025,Shendam,Plateau,no,
+GN-7730026,Muya,Niger,no,
+GN-7730027,Paikoro,Niger,no,
+GN-7730030,Atakunmosa East,Osun,no,Atakunmosa-East
+GN-7730042,Atakunmosa West,Osun,no,Atakunmosa-West
+GN-7730050,Borsari,Yobe,no,
+GN-7730051,Boluwaduro,Osun,no,
+GN-7730052,Boripe,Osun,no,
+GN-7730054,Ibarapa East,Oyo,no,Ibarapa-East
+GN-7730055,Ibarapa North,Oyo,no,Ibarapa-North
+GN-7730056,Gulani,Yobe,no,
+GN-7730057,Ido,Oyo,no,
+GN-7730058,Kajola,Oyo,no,
+GN-7730059,Lagelu,Oyo,no,
+GN-7730060,Ori Ire,Oyo,no,Ori-Ire
+GN-7730061,Oyo East,Oyo,no,Oyo-East
+GN-7730062,Oyo West,Oyo,no,Oyo-West
+GN-7730066,Saki West,Oyo,no,Saki-West
+GN-7730086,Gokana,Rivers,no,
+GN-7730104,Ikwerre,Rivers,no,
+GN-7730136,Ogu Bolo,Rivers,no,Ogu-Bolo
+GN-7730382,Isiala-Ngwa South,Abia,no,Isiala Ngwa South;Isiala-Ngwa-South
+GN-7730384,Ugwunagbo,Abia,no,
+GN-7730386,Ukwa West,Abia,no,Ukwa-West
+GN-7730388,Umuahia South,Abia,no,Umuahia-South
+GN-7730390,Eastern Obolo,Akwa Ibom,no,Eastern-Obolo
+GN-7730394,Nsit Atai,Akwa Ibom,no,Nsit-Atai
+GN-7730396,Nsit Ubium,Akwa Ibom,no,Nsit-Ubium
+GN-7730397,Onna,Akwa Ibom,yes,
+GN-7730398,Agatu,Benue,no,
+GN-7730399,Gwer West,Benue,no,Gwer-West
+GN-7730400,Konshisha,Benue,no,
+GN-7730401,Ushongo,Benue,no,
+GN-7732748,Lekki,Lagos,no,
+GN-7871247,Bwari,Federal Capital Territory,no,
+GN-7871248,Tafa,Niger,no,
+GN-7871249,Kagarko,Kaduna,no,
+GN-7871251,Chikun,Kaduna,no,
+GN-7871253,Kaduna South,Kaduna,no,Kaduna-South
+GN-7871254,Makarfi,Kaduna,no,
+GN-7871255,Kaduna North,Kaduna,no,Kaduna-North
+GN-7871258,Sabon Gari,Kaduna,no,Sabon-Gari
+GN-7871259,Kudan,Kaduna,no,
+GN-7871261,Kiru,Kano,no,
+GN-7871264,Garum Mallam,Kano,no,Garum-Mallam
+GN-7871266,Dawakin Kudu,Kano,no,Dawakin-Kudu
+GN-7871268,Kumbotso,Kano,no,
+GN-7871270,Fagge,Kano,no,
+GN-7871279,Kosofe,Lagos,no,
+GN-7871290,Apapa,Lagos,no,
+GN-7871294,Amuwo Odofin,Lagos,no,Amuwo-Odofin
+GN-7871297,Ojo,Lagos,no,
+GN-7871303,Ikenne,Ogun,no,
+GN-7871304,Odogbolu,Ogun,no,
+GN-7873873,Ijebu East,Ogun,no,Ijebu-East
+GN-7873875,Odigbo,Ondo,no,
+GN-7873877,Ovia South-West,Edo,no,Ovia South West;Ovia-South-West
+GN-7873878,Ovia North-East,Edo,no,Ovia North East;Ovia-North-East
+GN-7873880,Orhionmwon,Edo,no,
+GN-7873883,Aniocha North,Delta,no,Aniocha-North
+GN-7873887,Onitsha North,Anambra,no,Onitsha-North
+GN-7873892,Ibadan North,Oyo,no,Ibadan-North
+GN-7873893,Akinyele,Oyo,no,
+GN-7873894,Afijio,Oyo,no,
+GN-7873899,Oyun,Kwara,no,
+GN-7873900,Ilorin West,Kwara,no,Ilorin-West
+GN-7873905,Obafemi Owode,Ogun,no,Obafemi-Owode
+GN-7873907,Ibadan South West,Oyo,no,Ibadan-South-West
+GN-7873908,Ibadan South East,Oyo,no,Ibadan-South-East
+GN-7873910,Ibadan North East,Oyo,no,Ibadan-North-East
+GN-7873911,Irepo,Oyo,no,
+GN-7873915,Koko-Besse,Kebbi,no,Koko Besse
+GN-7873920,Yabo,Sokoto,no,
+GN-7873921,Wamako,Sokoto,no,
+GN-7873925,Oji-River,Enugu,no,Oji River
+GN-7873926,Enugu South,Enugu,no,Enugu-South
+GN-7873928,Port-Harcourt,Rivers,no,Port Harcourt
+GN-7873930,Obio/Akpor,Rivers,no,Obio Akpor
+GN-7873936,Isuikwuato,Abia,no,
+GN-7873938,Nkanu East,Enugu,no,Nkanu-East
+GN-7874704,Khana,Rivers,no,
+GN-7910313,Birnin Gwari,Kaduna,no,Birnin-Gwari
+GN-7910314,Sanga,Kaduna,yes,
+GN-7910323,Minjibir,Kano,no,
+GN-7910324,Ungogo,Kano,no,
+GN-7910325,Makoda,Kano,no,
+GN-7910326,Kunchi,Kano,no,
+GN-7910327,Rimin Gado,Kano,no,Rimin-Gado
+GN-7910328,Rogo,Kano,no,
+GN-7910330,Asa,Kwara,yes,
+GN-7910331,Baruten,Kwara,no,
+GN-7910332,Pategi,Kwara,no,
+GN-7910340,Shanono,Kano,no,
+GN-7910343,Bunkure,Kano,no,
+GN-7910346,Ifako/Ijaye,Lagos,no,Ifako Ijaye
+GN-7910348,Ibeju Lekki,Lagos,no,Ibeju-Lekki
+GN-7910352,Oshodi/Isolo,Lagos,no,Oshodi Isolo
+GN-7932057,Obi,,no,
+GN-7932058,Keana,Nasarawa,no,
+GN-7932059,Markurdi,Benue,no,
+GN-7932060,Oturkpo,Benue,no,
+GN-7932061,Ohimini,Benue,no,
+GN-7932062,Okpokwu,Benue,no,
+GN-7932063,Isi-Uzo,Enugu,no,Isi Uzo
+GN-7932064,Dunukofia,Anambra,no,
+GN-7932071,Uhunmwonde,Edo,no,
+GN-7932077,Ikpoba-Okha,Edo,no,Ikpoba Okha
+GN-7932082,Nkanu West,Enugu,no,Nkanu-West
+GN-7932084,Umu-Nneochi,Abia,no,Umu Nneochi
+GN-7932085,Umuahia North,Abia,no,Umuahia-North
+GN-7932087,Isiala-Ngwa North,Abia,no,Isiala Ngwa North;Isiala-Ngwa-North
+GN-7932088,Obi Nwga,Abia,no,Obi-Nwga
+GN-7932490,Giwa,Kaduna,no,
+GN-7932491,Uzo-Uwani,Enugu,no,Uzo Uwani
+GN-7932498,Eti Osa,Lagos,no,Eti-Osa
+GN-7932502,Abi,Cross River,no,
+GN-7932527,Ajeromi/Ifelodun,Lagos,no,Ajeromi Ifelodun
+GN-8555718,Ibadan North West,Oyo,no,Ibadan-North-West
+GN-8631809,Dandi,Kebbi,yes,
+GN-8631810,Suru,Kebbi,yes,
+GN-8631811,Bunza,Kebbi,no,
+GN-8631812,Kalgo,Kebbi,no,
+GN-8631813,Fakai,Kebbi,no,
+GN-8631814,Sakaba,Kebbi,no,
+GN-8632704,Wasagu-Danko,Kebbi,no,Wasagu Danko
+GN-8632705,Aleiro,Kebbi,no,
+GN-8632708,Augie,Kebbi,no,
+GN-8632709,Arewa Dandi,Kebbi,no,Arewa-Dandi
+GN-8632710,Gudu,Sokoto,yes,
+GN-8632712,Tangaza,Sokoto,no,
+GN-8632714,Gada,Sokoto,no,
+GN-8632715,Sabon Birni,Sokoto,no,Sabon-Birni
+GN-8632717,Isa,Sokoto,yes,
+GN-8632719,Kware,Sokoto,no,
+GN-8632721,Silame,Sokoto,no,
+GN-8633493,Dange-Shuni,Sokoto,no,Dange Shuni
+GN-8633494,Tureta,Sokoto,no,
+GN-8633495,Shagari,Sokoto,no,
+GN-8633497,Kebbe,Sokoto,no,
+GN-8633499,Maradun,Zamfara,no,
+GN-8633500,Zurmi,Zamfara,no,
+GN-8633502,Birnin Magaji-Kiyaw,Zamfara,no,Birnin Magaji Kiyaw;Birnin-Magaji-Kiyaw
+GN-8633503,Bakura,Zamfara,no,
+GN-8633506,Bukkuyum,Zamfara,no,
+GN-8633547,Bungudu,Zamfara,no,
+GN-8633553,Kaita,Katsina,no,
+GN-8633554,Batagarawa,Katsina,no,
+GN-8633555,Rimi,Katsina,no,
+GN-8633556,Kurfi,Katsina,no,
+GN-8633557,Bindawa,Katsina,no,
+GN-8633558,Mani,Katsina,yes,
+GN-8633561,Dutsi,Katsina,no,
+GN-8633562,Sandamu,Katsina,no,
+GN-8633564,Baure,Katsina,no,
+GN-8633642,Ingawa,Katsina,no,
+GN-8633643,Kusada,Katsina,no,
+GN-8633644,Charanchi,Katsina,no,
+GN-8633645,Dutsin Ma,Katsina,no,Dutsin-Ma
+GN-8633646,Safana,Katsina,no,
+GN-8633647,Dan Musa,Katsina,no,Dan-Musa
+GN-8633649,Matazu,Katsina,no,
+GN-8633654,Kafur,Katsina,no,
+GN-8633658,Faskari,Katsina,no,
+GN-8633670,Dandume,Katsina,no,
+GN-8633693,Gabasawa,Kano,no,
+GN-8633694,Bichi,Kano,no,
+GN-8633695,Tsanyawa,Kano,no,
+GN-8633696,Bagwai,Kano,no,
+GN-8633698,Kabo,Kano,yes,
+GN-8633699,Dawakin Tofa,Kano,no,Dawakin-Tofa
+GN-8633700,Gezawa,Kano,no,
+GN-8633717,Madobi,Kano,no,
+GN-8633718,Ajingi,Kano,no,
+GN-8633720,Albasu,Kano,no,
+GN-8633721,Karaye,Kano,no,
+GN-8633725,Sumaila,Kano,no,
+GN-8633726,Tudun Wada,Kano,no,Tudun-Wada
+GN-8633727,Doguwa,Kano,no,
+GN-8633817,Tarauni,Kano,no,
+GN-8633818,Nassarawa,Kano,no,
+GN-8633819,Dala,Kano,yes,
+GN-8633820,Gwale,Kano,no,
+GN-8633821,Kano Municipal,Kano,no,Kano-Municipal
+GN-8634237,Gwiwa,Jigawa,no,
+GN-8634238,Yankwashi,Jigawa,no,
+GN-8634239,Roni,Jigawa,no,
+GN-8634242,Garki,Jigawa,yes,
+GN-8634243,Sule Tankakar,Jigawa,no,Sule-Tankakar
+GN-8634245,Maigatari,Jigawa,no,
+GN-8634248,Taura,Jigawa,yes,
+GN-8634249,Kaugama,Jigawa,no,
+GN-8634250,Miga,Jigawa,no,
+GN-8634251,Jahun,Jigawa,no,
+GN-8634255,Auyo,Jigawa,no,
+GN-8634257,Guri,Jigawa,no,
+GN-8634258,Kiri Kasama,Jigawa,no,Kiri-Kasama
+GN-8634259,Biriniwa,Jigawa,no,
+GN-8634260,Malam Maduri,Jigawa,no,Malam-Maduri
+GN-8634262,Buji,Jigawa,yes,
+GN-8634264,Ningi,Bauchi,yes,
+GN-8634265,Warji,Bauchi,no,
+GN-8634266,Toro,Bauchi,yes,
+GN-8634288,Ganjuwa,Bauchi,no,
+GN-8634289,Giade,Bauchi,no,
+GN-8634290,Shira,Bauchi,yes,
+GN-8634291,Damban,Bauchi,no,
+GN-8634293,Jama'Are,Bauchi,no,
+GN-8634303,Itas/Gadau,Bauchi,no,Itas Gadau
+GN-8634304,Zaki,Bauchi,no,
+GN-8634310,Kirfi,Bauchi,no,
+GN-8634313,Alkaleri,Bauchi,no,
+GN-8634314,Tafawa-Balewa,Bauchi,no,Tafawa Balewa
+GN-8634505,Kanam,Plateau,yes,
+GN-8634506,Kanke,Plateau,yes,
+GN-8634507,Langtang North,Plateau,no,Langtang-North
+GN-8634508,Wase,Plateau,no,
+GN-8634509,Mangu,Plateau,no,
+GN-8634511,Barkin Ladi,Plateau,no,Barkin-Ladi
+GN-8634512,Riyom,Plateau,no,
+GN-8634513,Jos South,Plateau,no,Jos-South
+GN-8634514,Jos North,Plateau,no,Jos-North
+GN-8634515,Jos East,Plateau,no,Jos-East
+GN-8634517,Mikang,Plateau,no,
+GN-8634518,Qua'An Pan,Plateau,no,Qua'An-Pan
+GN-8634539,Langtang South,Plateau,no,Langtang-South
+GN-8634540,Zangon Kataf,Kaduna,no,Zangon-Kataf
+GN-8634541,Kaura,Kaduna,no,
+GN-8634542,Jema'A,Kaduna,no,
+GN-8634544,Kauru,Kaduna,no,
+GN-8634546,Ikara,Kaduna,no,
+GN-8634565,Kuban,Kaduna,yes,
+GN-8634602,Jaba,Kaduna,yes,
+GN-8634912,Mariga,Niger,no,
+GN-8634914,Shiroro,Niger,no,
+GN-8634916,Mashegu,Niger,no,
+GN-8634918,Wushishi,Niger,no,
+GN-8634919,Bosso,Niger,yes,
+GN-8634966,Abaji,Federal Capital Territory,no,
+GN-8635054,Municipal Area Council,Federal Capital Territory,no,Municipal-Area-Council
+GN-8635055,Toto,Nasarawa,yes,
+GN-8635057,Karu,Nasarawa,no,
+GN-8635058,Kokona,Nasarawa,no,
+GN-8635059,Nasarawa Egon,Nasarawa,no,Nasarawa-Egon
+GN-8635062,Awe,Nasarawa,no,
+GN-8635063,Moro,Kwara,yes,
+GN-8635064,Ilorin East,Kwara,no,Ilorin-East
+GN-8635162,Ilorin South,Kwara,no,Ilorin-South
+GN-8635165,Isin,Kwara,no,
+GN-8635166,Oke Ero,Kwara,no,Oke-Ero
+GN-8635167,Ekiti,Kwara,no,
+GN-8635168,Edu,Kwara,no,
+GN-8636065,Saki East,Oyo,no,Saki-East
+GN-8636066,Atisbo,Oyo,no,
+GN-8636067,Atiba,Oyo,no,
+GN-8636068,Ogbomosho North,Oyo,no,Ogbomosho-North
+GN-8636069,Ogo Oluwa,Oyo,no,Ogo-Oluwa
+GN-8636070,Itesiwaju,Oyo,no,
+GN-8636319,Ibarapa Central,Oyo,no,Ibarapa-Central
+GN-8636320,Egbeda,Oyo,no,
+GN-8636321,Ogbomosho South,Oyo,no,Ogbomosho-South
+GN-8636322,Imeko Afon,Ogun,no,Imeko-Afon
+GN-8636323,Egbado North,Ogun,no,Egbado-North
+GN-8636324,Egbado South,Ogun,no,Egbado-South
+GN-8636325,Ipokia,Ogun,no,
+GN-8636326,Ado Odo/Ota,Ogun,no,Ado Odo Ota;Ado-Odo/Ota
+GN-8636328,Odeda,Ogun,no,
+GN-8636329,Abeokuta North,Ogun,no,Abeokuta-North
+GN-8636330,Abeokuta South,Ogun,no,Abeokuta-South
+GN-8636331,Ewekoro,Ogun,no,
+GN-8636332,Remo North,Ogun,no,Remo-North
+GN-8636333,Ijebu North,Ogun,no,Ijebu-North
+GN-8636334,Ijebu North East,Ogun,no,Ijebu-North-East
+GN-8636335,Ogun Waterside,Ogun,no,Ogun-Waterside
+GN-8636368,Aiyedire,Osun,no,
+GN-8636369,Aiyedade,Osun,no,
+GN-8636370,Ede South,Osun,no,Ede-South
+GN-8636372,Orolu,Osun,no,
+GN-8636373,Ifedayo,Osun,no,
+GN-8636374,Obokun,Osun,no,
+GN-8636375,Ilesha West,Osun,no,Ilesha-West
+GN-8636376,Ilesha East,Osun,no,Ilesha-East
+GN-8636377,Ife North,Osun,no,Ife-North
+GN-8636730,Efon,Ekiti,no,
+GN-8636731,Ekiti West,Ekiti,no,Ekiti-West
+GN-8636732,Ijero,Ekiti,no,
+GN-8636733,Moba,Ekiti,yes,
+GN-8636734,Ido-Osi,Ekiti,no,Ido Osi
+GN-8636735,Ilejemeje,Ekiti,no,
+GN-8636736,Oye,Ekiti,no,
+GN-8636737,Ikole,Ekiti,no,
+GN-8636738,Ekiti East,Ekiti,no,Ekiti-East
+GN-8636739,Irepodun/Ifelodun,Ekiti,no,Irepodun Ifelodun
+GN-8636741,Gbonyin,Ekiti,no,
+GN-8636742,Emure,Ekiti,no,
+GN-8636743,Ise/Orun,Ekiti,no,Ise Orun
+GN-8636744,Ikere,Ekiti,no,
+GN-8636745,Ekiti South-West,Ekiti,no,Ekiti South West;Ekiti-South-West
+GN-8636746,Ilaje,Ondo,no,
+GN-8636747,Ese Odo,Ondo,no,Ese-Odo
+GN-8636748,Okitipupa,Ondo,no,
+GN-8636749,Irele,Ondo,no,
+GN-8636750,Ondo West,Ondo,no,Ondo-West
+GN-8636751,Ondo East,Ondo,no,Ondo-East
+GN-8636752,Ile Oluji/Okeigbo,Ondo,no,Ile Oluji Okeigbo;Ile-Oluji/Okeigbo
+GN-8636753,Ifedore,Ondo,no,
+GN-8636754,Akure South,Ondo,no,Akure-South
+GN-8636755,Akure North,Ondo,no,Akure-North
+GN-8636757,Ose,Ondo,no,
+GN-8636758,Akoko South West,Ondo,no,Akoko-South-West
+GN-8636759,Akoko South East,Ondo,no,Akoko-South-East
+GN-8636760,Akoko North East,Ondo,no,Akoko-North-East
+GN-8636761,Akoko North West,Ondo,no,Akoko-North-West
+GN-8636763,Egor,Edo,no,
+GN-8636764,Oredo,Edo,no,
+GN-8636765,Iguegben,Edo,no,
+GN-8636766,Esan West,Edo,no,Esan-West
+GN-8636767,Esan Central,Edo,no,Esan-Central
+GN-8636768,Esan North-East,Edo,no,Esan North East;Esan-North-East
+GN-8636769,Esan South-East,Edo,no,Esan South East;Esan-South-East
+GN-8636770,Owan West,Edo,no,Owan-West
+GN-8636771,Owan East,Edo,no,Owan-East
+GN-8636772,Akoko-Edo,Edo,no,Akoko Edo
+GN-8636773,Etsako East,Edo,no,Etsako-East
+GN-8636774,Etsako West,Edo,no,Etsako-West
+GN-8636775,Etsako Central,Edo,no,Etsako-Central
+GN-8637555,Kogi,Kogi,no,
+GN-8637963,Ogori/Magongo,Kogi,no,Ogori Magongo
+GN-8637975,Olamaboro,Kogi,no,
+GN-8637984,Okpe,Delta,no,
+GN-8638032,Ayamelum,Anambra,no,
+GN-8638035,Aguata,Anambra,no,
+GN-8638038,Nnewi North,Anambra,no,Nnewi-North
+GN-8638042,Ekwusigo,Anambra,no,
+GN-8638046,Onitsha South,Anambra,no,Onitsha-South
+GN-8638070,Ekeremor,Bayelsa,no,
+GN-8638072,Southern Ijaw,Bayelsa,no,Southern-Ijaw
+GN-8638073,Sagbama,Bayelsa,no,
+GN-8638087,Yenegoa,Bayelsa,no,
+GN-8638091,Kolokuma/Opokuma,Bayelsa,no,Kolokuma Opokuma
+GN-8638092,Ogbia,Bayelsa,no,
+GN-8638095,Nembe,Bayelsa,no,
+GN-8638097,Brass,Bayelsa,no,
+GN-8638107,Ahoada East,Rivers,no,Ahoada-East
+GN-8638118,Abua/Odual,Rivers,no,Abua Odual
+GN-8638120,Emuoha,Rivers,no,
+GN-8638156,Degema,Rivers,no,
+GN-8638158,Eleme,Rivers,no,
+GN-8638159,Asari-Toru,Rivers,no,Asari Toru
+GN-8638161,Opobo/Nkoro,Rivers,no,Opobo Nkoro
+GN-8638163,Ngor-Okpala,Imo,no,Ngor Okpala
+GN-8638164,Owerri Municipal,Imo,no,Owerri-Municipal
+GN-8638290,Ikeduru,Imo,no,
+GN-8638291,Ezinihitte,Imo,no,
+GN-8638293,Ideato North,Imo,no,Ideato-North
+GN-8638294,Ideato South,Imo,no,Ideato-South
+GN-8638327,Isu,Imo,no,
+GN-8638329,Nwangele,Imo,no,
+GN-8638331,Owerri North,Imo,no,Owerri-North
+GN-8638391,Osisioma Ngwa,Abia,no,Osisioma-Ngwa
+GN-8638394,Ini,Akwa Ibom,no,
+GN-8638447,Obot Akara,Akwa Ibom,no,Obot-Akara
+GN-8638448,Ikono,Akwa Ibom,no,
+GN-8638450,Ibiono Ibom,Akwa Ibom,no,Ibiono-Ibom
+GN-8638452,Essien Udim,Akwa Ibom,no,Essien-Udim
+GN-8638453,Ika,Akwa Ibom,no,
+GN-8638454,Etim Ekpo,Akwa Ibom,no,Etim-Ekpo
+GN-8638456,Uruan,Akwa Ibom,no,
+GN-8638457,Ibesikpo Asutan,Akwa Ibom,no,Ibesikpo-Asutan
+GN-8638459,Ukanafun,Akwa Ibom,no,
+GN-8638460,Nsit Ibom,Akwa Ibom,no,Nsit-Ibom
+GN-8638465,Ikot Abasi,Akwa Ibom,no,Ikot-Abasi
+GN-8638468,Ibeno,Akwa Ibom,no,
+GN-8638469,Mbo,Akwa Ibom,no,
+GN-8638474,Udung Uko,Akwa Ibom,no,Udung-Uko
+GN-8638475,Urue Offong/Oruko,Akwa Ibom,no,Urue Offong Oruko;Urue-Offong/Oruko
+GN-8638478,Okobo,Akwa Ibom,no,
+GN-8638479,Oron,Akwa Ibom,no,
+GN-8638513,Yala,Cross River,yes,
+GN-8638542,Bekwarra,Cross River,no,
+GN-8638544,Obanliku,Cross River,no,
+GN-8638545,Etung,Cross River,no,
+GN-8638546,Yakurr,Cross River,no,
+GN-8638547,Biase,Cross River,no,
+GN-8638548,Akamkpa,Cross River,no,
+GN-8638549,Odukpani,Cross River,no,
+GN-8638550,Calabar Municipal,Cross River,no,Calabar-Municipal
+GN-8638551,Calabar South,Cross River,no,Calabar-South
+GN-8638552,Akpabuyo,Cross River,no,
+GN-8643695,Afikpo South,Ebonyi,no,Afikpo-South
+GN-8659710,Ishielu,Ebonyi,no,
+GN-8659711,Ohaukwu,Ebonyi,no,
+GN-8659712,Ebonyi,Ebonyi,no,
+GN-8659713,Ezza North,Ebonyi,no,Ezza-North
+GN-8659715,Onicha,Ebonyi,no,
+GN-8659716,Ezza South,Ebonyi,no,Ezza-South
+GN-8659717,Ohaozara,Ebonyi,no,
+GN-8659718,Ivo,Ebonyi,no,
+GN-8659719,Udenu,Enugu,no,
+GN-8659737,Igbo-Eze-South,Enugu,no,Igbo Eze South
+GN-8659739,Igbo-Etiti,Enugu,no,Igbo Etiti
+GN-8659740,Enugu North,Enugu,no,Enugu-North
+GN-8659741,Ezeagu,Enugu,no,
+GN-8659742,Aninri,Enugu,no,
+GN-8659758,Apa,Benue,yes,
+GN-8659759,Tarka,Benue,no,
+GN-8659760,Ado,Benue,no,
+GN-8659762,Oju,Benue,no,
+GN-8659763,Ukum,Benue,yes,
+GN-8659771,Karim Lamido,Taraba,no,Karim-Lamido
+GN-8659773,Zing,Taraba,no,
+GN-8659774,Yorro,Taraba,no,
+GN-8659776,Ardo-Kola,Taraba,no,Ardo Kola
+GN-8659779,Bali,Taraba,yes,
+GN-8659781,Donga,Taraba,no,
+GN-8659783,Ussa,Taraba,no,
+GN-8659784,Kurmi,Taraba,no,
+GN-8659785,Sardauna,Taraba,no,
+GN-8659786,Gashaka,Taraba,no,
+GN-8659787,Shomgom,Gombe,no,
+GN-8659788,Billiri,Gombe,no,
+GN-8659789,Balanga,Gombe,yes,
+GN-8659792,Yamaltu/Deba,Gombe,no,Yamaltu Deba
+GN-8659794,Kwami,Gombe,no,
+GN-8659796,Funakaye,Gombe,no,
+GN-8659798,Michika,Adamawa,no,
+GN-8659799,Mubi North,Adamawa,no,Mubi-North
+GN-8659800,Mubi South,Adamawa,no,Mubi-South
+GN-8659801,Hong,Adamawa,yes,
+GN-8659802,Maiha,Adamawa,no,
+GN-8659804,Song,Adamawa,yes,
+GN-8659805,Shelleng,Adamawa,no,
+GN-8659806,Guyuk,Adamawa,no,
+GN-8659807,Larmurde,Adamawa,no,
+GN-8659809,Demsa,Adamawa,no,
+GN-8659810,Girei,Adamawa,no,
+GN-8659811,Yola North,Adamawa,no,Yola-North
+GN-8659812,Yola South,Adamawa,no,Yola-South
+GN-8659814,Jada,Adamawa,no,
+GN-8659816,Teungo,Adamawa,no,
+GN-8659822,Abadam,Borno,no,
+GN-8659823,Mobbar,Borno,no,
+GN-8659825,Guzamala,Borno,no,
+GN-8659826,Gubio,Borno,no,
+GN-8659827,Nganzai,Borno,no,
+GN-8659832,Kala-Balge,Borno,no,Kala Balge
+GN-8659833,Mafa,Borno,yes,
+GN-8659835,Jere,Borno,no,
+GN-8659837,Kaga,Borno,yes,
+GN-8659841,Chibok,Borno,no,
+GN-8659842,Askira-Uba,Borno,no,Askira Uba
+GN-8659844,Hawul,Borno,no,
+GN-8659845,Bayo,Borno,no,
+GN-8659847,Kwaya Kusar,Borno,no,Kwaya-Kusar
+GN-8659863,Yusufari,Yobe,no,
+GN-8659864,Yunusari,Yobe,no,
+GN-8659865,Karasuwa,Yobe,no,
+GN-8659866,Barde,Yobe,no,
+GN-8659868,Jakusko,Yobe,no,
+GN-8659869,Tarmua,Yobe,no,
+GN-8659871,Fune,Yobe,no,
+GN-8659872,Nangere,Yobe,no,
+GN-8659874,Fika,Yobe,no,
+GN-9172954,Bakassi,Cross River,no,
+GN-9485472,Koko/Besse Local Government Area,Kebbi,no,Koko Besse Local Government Area;Koko/Besse-Local-Government-Area
+GN-9485473,Oshodi-Isolo Local Government Area,Lagos,no,Oshodi Isolo Local Government Area;Oshodi-Isolo-Local-Government-Area
+GN-9485474,Lagos Mainland Local Government Area,Lagos,no,Lagos-Mainland-Local-Government-Area
+GN-9485475,Ifako-Ijaiye Local Government Area,Lagos,no,Ifako Ijaiye Local Government Area;Ifako-Ijaiye-Local-Government-Area
+GN-9485476,Lagos Island Local Government Area,Lagos,no,Lagos-Island-Local-Government-Area
+GN-9485477,Ogu/Bolo Local Government Area,Rivers,no,Ogu Bolo Local Government Area;Ogu/Bolo-Local-Government-Area
+GN-9485478,Mbaitoli Local Government Area,Imo,no,Mbaitoli-Local-Government-Area
+GN-9485480,Isiala Ngwa North Local Government Area,Abia,no,Isiala-Ngwa-North-Local-Government-Area
+GN-9485481,Isiala Ngwa South Local Government Area,Abia,no,Isiala-Ngwa-South-Local-Government-Area
+GN-9485482,Makurdi Local Government Area,Benue,no,Makurdi-Local-Government-Area
+GN-9485483,Buruku Local Government Area,Benue,no,Buruku-Local-Government-Area
+GN-9485484,Bursari Local Government Area,Yobe,no,Bursari-Local-Government-Area
+GN-9492098,Yauri Local Government Area,Kebbi,no,Yauri-Local-Government-Area
+GN-12102562,Alari-Isadan,Ogun,no,Alari Isadan
+GN-12129605,Chakwama,Jigawa,no,
+LGA-ayedade,Ayedade,,no,
+LGA-ayedire,Ayedire,,no,
+LGA-bade,Bade,,yes,
+LGA-bagudu,Bagudu,,no,
+LGA-bursari,Bursari,,no,
+LGA-buruku,Buruku,,no,
+LGA-dambam,Dambam,,no,
+LGA-garunmalam,Garun Malam,,no,Garun-Malam
+LGA-kubau,Kubau,,no,
+LGA-lagosisland,Lagos Island,,no,Lagos-Island
+LGA-lagosmainland,Lagos Mainland,,no,Lagos-Mainland
+LGA-lamurde,Lamurde,,no,
+LGA-malammadori,Malam Madori,,no,Malam-Madori
+LGA-munya,Munya,,no,
+LGA-onuimo,Onuimo,,no,
+LGA-suletankarkar,Sule Tankarkar,,no,Sule-Tankarkar
+LGA-tarmuwa,Tarmuwa,,no,
+LGA-wamakko,Wamakko,,no,
+LGA-yewanorth,Yewa North,,no,Yewa-North
+LGA-yewasouth,Yewa South,,no,Yewa-South

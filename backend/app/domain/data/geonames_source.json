@@ -1,0 +1,10 @@
+{
+  "source": "https://download.geonames.org/export/dump/",
+  "retrieved": "2026-12-26",
+  "NG.zip": "7b0f2cde6fa8a3eaa50d796e328f7a806648248c62e93ffad2dde420d8c599cc",
+  "cities500.zip": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+  "lga_source": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2_simplified.geojson",
+  "states": 36,
+  "places": 1146,
+  "shared": 91
+}
