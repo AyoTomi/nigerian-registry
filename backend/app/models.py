@@ -67,6 +67,7 @@ class Author(Record, Base):
     display_name: Mapped[str]
     normalized_name: Mapped[str] = mapped_column(index=True)
     orcid: Mapped[str | None] = mapped_column(unique=True)
+    openalex_id: Mapped[str | None] = mapped_column(unique=True)
 
 
 class Institution(Record, Base):
@@ -76,6 +77,7 @@ class Institution(Record, Base):
     country_code: Mapped[str | None] = mapped_column(String(2))
     ror_id: Mapped[str | None] = mapped_column(unique=True)
     website: Mapped[str | None]
+    openalex_id: Mapped[str | None] = mapped_column(unique=True)
 
 
 class WorkAuthor(Record, Base):
@@ -130,3 +132,19 @@ class HarvestRun(Record, Base):
     records_failed: Mapped[int] = mapped_column(server_default="0")
     last_cursor: Mapped[str | None]
     error_summary: Mapped[str | None]
+
+
+class QuarantinedRecord(Record, Base):
+    __tablename__ = "quarantined_records"
+    harvest_run_id: Mapped[uuid.UUID] = link("harvest_runs.id")
+    reason: Mapped[str]
+    raw_metadata: Mapped[dict] = mapped_column(JSONB)
+
+
+class DuplicateCandidate(Record, Base):
+    __tablename__ = "duplicate_candidates"
+    work_a_id: Mapped[uuid.UUID] = link("works.id", "CASCADE")
+    work_b_id: Mapped[uuid.UUID] = link("works.id", "CASCADE")
+    score: Mapped[float]
+    status: Mapped[str] = mapped_column(String(20), server_default="pending")
+    __table_args__ = (UniqueConstraint("work_a_id", "work_b_id"),)
