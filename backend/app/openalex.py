@@ -65,10 +65,10 @@ class OpenAlexClient:
                                  timeout=30, transport=transport)
         self.sleep = sleep
 
-    def get(self, params: dict, retries: int = 5) -> dict:
+    def get(self, params: dict, retries: int = 5, path: str = "/works") -> dict:
         for attempt in range(retries + 1):
             try:
-                response = self.http.get("/works", params=params)
+                response = self.http.get(path, params=params)
                 if response.status_code != 429 and response.status_code < 500:
                     response.raise_for_status()  # other 4xx: fail, do not retry
                     return response.json()
@@ -78,6 +78,13 @@ class OpenAlexClient:
             if attempt < retries:
                 self.sleep(min(2 ** attempt, 60) + random.random())
         raise RuntimeError(f"OpenAlex failed after {retries} retries: {error}")
+
+    def complete(self, raw: dict) -> dict:
+        """List results cut long author lists. Fetch the full record when that happens."""
+        if not raw.get("is_authors_truncated"):
+            return raw
+        work_id = raw["id"].rsplit("/", 1)[-1]
+        return self.get({}, path=f"/works/{work_id}")
 
     def pages(self, cursor: str = "*", since: date | None = None,
               scope: str = "affiliated"):

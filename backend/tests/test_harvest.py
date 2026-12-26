@@ -47,3 +47,9 @@ def test_client_error_fails_the_run(sessions):
 
 def test_doi_is_normalized():
     assert normalize_doi(GOOD["doi"]) == "10.999999/test"
+
+
+def test_truncated_authors_are_fetched_in_full(sessions):
+    cut = {**GOOD, "authorships": [], "is_authors_truncated": True}
+    run = harvest(sessions, client(page(cut), httpx.Response(200, json=GOOD)))
+    assert (run.records_created, run.records_failed) == (1, 0)

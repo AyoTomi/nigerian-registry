@@ -24,8 +24,6 @@ def classify_work(session, work: m.Work) -> bool:
         return False  # a human decision is never overwritten by a rule
     if result is None:
         tier, tests, evidence = "low", [], []
-        if last is None:
-            return False
     else:
         tier, tests, evidence = result.tier, result.tests, result.evidence
     if last and (last.qualification_tier, last.tests_passed, last.evidence,

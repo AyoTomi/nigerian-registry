@@ -120,6 +120,7 @@ def harvest(sessions, client, max_pages: int = 1, since: date | None = None,
             for raw in records:
                 counts["fetched"] += 1
                 try:
+                    raw = client.complete(raw)
                     with sessions() as session:
                         counts[save_record(session, source_id, raw)] += 1
                         session.commit()
